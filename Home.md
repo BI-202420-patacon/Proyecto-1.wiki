@@ -11,3 +11,6 @@
 
 ### Documentos en excel del test con las predicciones generadas por el modelo
 [Predicciones](https://github.com/BI-202420-patacon/Proyecto-1/blob/main/data/predictODScat_345.xlsx)
+
+### Video explicativo del proyecto
+[Video](https://youtu.be/T29_lbOORBU)
