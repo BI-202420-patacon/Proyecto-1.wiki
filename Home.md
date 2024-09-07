@@ -1,1 +1,1 @@
-Welcome to the Proyecto-1 wiki!
+[Taller 1 TS](Entrega1.ipynb)
