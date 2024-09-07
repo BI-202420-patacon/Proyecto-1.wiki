@@ -10,4 +10,4 @@
 [Documento](https://uniandes-my.sharepoint.com/:w:/r/personal/s_tinjaca_uniandes_edu_co/Documents/Semestres/Sem%206/BI/Documento9.docx?d=wf9ac21df0bdf42b7b13dfe88657cf693&csf=1&web=1&e=FKNzXl)
 
 ### Documentos en excel del test con las predicciones generadas por el modelo
-[Predicciones](data/predictODScat_345.xlsx)
+[Predicciones](https://github.com/BI-202420-patacon/Proyecto-1/blob/main/data/predictODScat_345.xlsx)
