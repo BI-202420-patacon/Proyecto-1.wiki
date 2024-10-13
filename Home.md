@@ -18,4 +18,4 @@
 ## Etapa 2
 
 ### Documentación proyecto
-[Documento](Etapa2/Documentacion Etapa 2 Proyecto 1.docx)
+[Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/c_avellanedac_uniandes_edu_co/Ede5O-d53XhPs3rCf66AutsBMBd46czUnXNrbmJwzYlqHQ?e=c8VH9a)
