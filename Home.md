@@ -1,4 +1,4 @@
-
+## Etapa 1
 ### NoteBook con los 3 modelos de a probar
 [Entrega Modelos](https://github.com/BI-202420-patacon/Proyecto-1/blob/main/Entrega1.ipynb)
 
@@ -14,3 +14,5 @@
 
 ### Video explicativo del proyecto
 [Video](https://youtu.be/T29_lbOORBU)
+
+## Etapa 2
