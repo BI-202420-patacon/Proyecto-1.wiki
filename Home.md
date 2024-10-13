@@ -19,4 +19,5 @@
 
 ### Documentación proyecto
 [Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/c_avellanedac_uniandes_edu_co/Ede5O-d53XhPs3rCf66AutsBMBd46czUnXNrbmJwzYlqHQ?e=c8VH9a)
+### Video
 [Video](https://youtu.be/cgNX622fPgs)
