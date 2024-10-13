@@ -18,3 +18,4 @@
 ## Etapa 2
 
 ### Documentación proyecto
+[Documento](Etapa2/Documentacion Etapa 2 Proyecto 1.docx)
